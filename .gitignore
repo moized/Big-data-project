@@ -1,8 +1,22 @@
-/bdv_env
-/BigDataProject_no_input.html
-/data
-/jdk-17
-/README_THESIS_UPGRADES.md
-/THESIS_ARCHITECTURE.md
-/VBL5160_STUDENT_ID_REMOVED_MohammedizedinMohammed
-/VBL5160_STUDENT_ID_REMOVED_MohammedizedinMohammed.zip
+# Sadece temiz kodlar kalacak şekilde ağır her şeyi engelliyoruz:
+# Sanal Ortamlar ve Paketler
+.venv/
+bdv_env/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+jdk-17/
+
+# Büyük Veri Setleri ve Klasörleri
+data/
+dataset/
+covid/
+covid1/
+
+# Ağır Sıkıştırılmış Arşivler ve Dosyalar
+*.zip
+*.rar
+*.tar.gz
+*.7z
+*.exe
+*.html
